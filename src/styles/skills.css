@@ -1,0 +1,249 @@
+.skills-section {
+  background: #f5f5f5;
+  padding: 120px 8%;
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #111;
+}
+
+.underline {
+  width: 60px;
+  height: 3px;
+  background: #d1d5db;
+  margin: 12px 0 70px;
+}
+
+/* GRID */
+.skills-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+}
+
+/* SKILLS CARD */
+.skills-card {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 28px;
+  border: 1px solid #e5e7eb;
+  transition: 0.4s ease;
+}
+
+.skills-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.06);
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0 40px;
+}
+
+.skill-tags span {
+  padding: 8px 16px;
+  font-size: 13px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+/* CIRCLES */
+.circle-group {
+  display: flex;
+  gap: 40px;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(#e5e7eb 0% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: 1.5s ease;
+}
+
+.circle-inner {
+  width: 90px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.circle span {
+  position: absolute;
+  bottom: -25px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ANIMATION STATES */
+.fill-95 {
+  background: conic-gradient(#111 0% 95%, #e5e7eb 95% 100%);
+}
+
+.fill-90 {
+  background: conic-gradient(#111 0% 90%, #e5e7eb 90% 100%);
+}
+
+.fill-88 {
+  background: conic-gradient(#111 0% 88%, #e5e7eb 88% 100%);
+}
+
+/* EDUCATION TIMELINE */
+.education-timeline {
+  border-top: 1px solid #e5e7eb;
+}
+
+.edu-item {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 40px;
+  padding: 50px 0;
+  border-bottom: 1px solid #e5e7eb;
+  transition: 0.4s ease;
+}
+
+.edu-item:hover {
+  transform: translateX(6px);
+}
+
+.edu-date {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9ca3af;
+  font-weight: 600;
+}
+
+.edu-content h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.edu-content h4 {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+.edu-content p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .skills-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .edu-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cgpa-badge {
+  background: #111;
+  color: white;
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  margin-left: 15px;
+}
+
+.cgpa-badge.light {
+  background: #e5e7eb;
+  color: #111;
+}
+
+.edu-content p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+
+.skills-section {
+  position: relative;
+  background: #f5f5f5;
+  padding: 120px 8%;
+  overflow: hidden;
+}
+
+.section-bg-text {
+  position: absolute;
+  top: 80px;
+  left: 8%;
+  font-size: 180px;
+  font-weight: 900;
+  color: rgba(0,0,0,0.04);
+  letter-spacing: 10px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.skills-container {
+  position: relative;
+  z-index: 2;
+}
+
+.section-tagline {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #6b7280;
+  max-width: 600px;
+}
+
+.edu-item {
+  padding: 20px 0;
+}
+
+
+
+.skills-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #e5e7eb;
+}
+
+.education-timeline {
+  position: relative;
+  padding-left: 40px;
+}
+
+.edu-item::before {
+  content: "";
+  position: absolute;
+  left: -32px;
+  top: 38px;
+  width: 14px;
+  height: 14px;
+  background: #111;
+  border-radius: 50%;
+}
